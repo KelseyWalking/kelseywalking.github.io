@@ -1,7 +1,7 @@
 
 baseURL: "https://kelseywalking.github.io/"
 locale: "en-US"
-title: "Kelsey's Research Notes"
+title: "Kelsey’ Research Log"
 theme: "PaperMod"
 
 enableRobotsTXT: true
